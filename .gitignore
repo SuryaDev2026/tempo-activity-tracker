@@ -3,3 +3,5 @@ Thumbs.db
 *.log
 node_modules/
 *.zip
+docs/pdf/
+docs/source/
