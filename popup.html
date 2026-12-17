@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tempo — Quick Activity Overview</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/icon32.png" />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/popup.css" />
+</head>
+<body class="popup-body">
+  <header class="popup-header">
+    <div class="popup-brand">
+      <img class="popup-brand-logo" src="icons/icon32.png" alt="Tempo" />
+      <div>
+        <div class="popup-brand-name">Tempo</div>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;gap:8px;">
+      <span class="status-pill" id="popup-status-pill">
+        <span class="status-dot" id="popup-status-dot"></span>
+        <span id="popup-status-text">Active</span>
+      </span>
+      <button type="button" class="btn btn-sm" id="popup-pause-btn">Pause</button>
+    </div>
+  </header>
+
+  <main class="popup-main" id="popup-main"></main>
+
+  <footer class="popup-footer">
+    <button type="button" class="btn btn-primary popup-open-btn" id="popup-open-dashboard-btn">
+      Open Full Dashboard
+    </button>
+    <div class="popup-privacy-note">
+      <span id="popup-shield-icon"></span>
+      <span>Stored 100% locally on your device</span>
+    </div>
+  </footer>
+
+  <script type="module" src="src/ui/popup.js"></script>
+</body>
+</html>
